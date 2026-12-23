@@ -1,0 +1,6 @@
+{
+  "name": "Cripta de Cinzas",
+  "description": "Roguelike tático em pixel art com progressão baseada em cartas, mapa ramificado, relíquias e batalhas em turnos contra o Rei das Cinzas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
